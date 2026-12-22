@@ -6,8 +6,6 @@
   />
 </p>
 
-
-
 <h2 align="center">👋 About Me</h2>
 
 <p align="center">
@@ -29,7 +27,6 @@
 </p>
 
 ---
-
 
 <h2 align="center">💻 SKILLS</h2>
 
@@ -62,6 +59,7 @@
   <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark"/>
   <img src="https://img.shields.io/badge/Suricata-EF3B2C?style=for-the-badge" alt="Suricata"/>
   <img src="https://img.shields.io/badge/Wazuh-00BFFF?style=for-the-badge" alt="Wazuh"/>
+  <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge" alt="Nmap"/>
   <img src="https://img.shields.io/badge/VLANs-4169E1?style=for-the-badge" alt="VLANs"/>
   <img src="https://img.shields.io/badge/Routing-2C3E50?style=for-the-badge" alt="Routing"/>
 </p>
@@ -72,6 +70,8 @@
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/>
+  <img src="https://img.shields.io/badge/Spring_Framework-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring Framework"/>
+  <img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge" alt="REST API"/>
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase"/>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
   <img src="https://img.shields.io/badge/Android_SDK-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android SDK"/>
@@ -109,5 +109,3 @@
 />
 
 </div>
-
-
