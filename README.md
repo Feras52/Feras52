@@ -9,9 +9,8 @@
 <h2 align="center">👋 About Me</h2>
 
 <p align="center">
-  Hi, I'm Firas, a Computer Science student interested in building and understanding how systems work.<br/>
-  My projects have allowed me to explore software development, artificial intelligence, and cybersecurity through practical work.<br/>
-  I'm particularly interested in technologies and projects that bring different areas of computer science together.
+  Hi, I'm Firas, a Computer Science student who likes getting hands-on with technology. </br>
+  I've worked on projects involving CNNs, machine learning, cybersecurity monitoring, and software development. I'm always exploring new things in different fields :D and I enjoy learning by experimenting, building, and sometimes breaking things along the way.
 </p>
 
 <p align="center">
