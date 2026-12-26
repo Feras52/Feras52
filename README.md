@@ -49,7 +49,7 @@
     </td>
     <td align="center" valign="middle" width="50%" style="border: none; padding-left: 15px; background: transparent;">
       <img
-  src="https://github-stats-extended.vercel.app/api/top-langs/?username=Feras52&theme=github_dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact"
+  src="https://github-stats-extended.vercel.app/api/top-langs/?username=Feras52&theme=github_dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact&v=2"
   alt="Top Languages"
   style="border: none;"
 />
