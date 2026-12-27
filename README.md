@@ -103,7 +103,9 @@
 <br />
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=feras52&theme=dark&hide_border=false" alt="GitHub Streak"/>
+  <p align="center">
+  <img src="./profile/streak.svg" alt="GitHub Streak"/>
+</p>
   <br/>
 </p>
 <img
